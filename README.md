@@ -10,7 +10,7 @@ El objetivo del tablero es facilitar la exploración visual y estadística de lo
 Contar con una vista interactiva ayuda a transformar resultados técnicos en lecturas claras sobre desigualdades estructurales, tendencias históricas y casos críticos, apoyando la interpretación de los hallazgos sin depender exclusivamente de un cuaderno estático.
 
 ## Vista previa del dashboard
-![Dashboard Esperanza de Vida Global](img/dashboard_preview.png)
+![Dashboard Esperanza de Vida Global](dashboard_preview.png)
 
 > **Enlace en vivo (Streamlit Community Cloud):** [PEGA_AQUI_TU_LINK_DE_STREAMLIT_COMMUNITY_CLOUD]
 

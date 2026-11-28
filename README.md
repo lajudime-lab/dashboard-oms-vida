@@ -12,7 +12,7 @@ Contar con una vista interactiva ayuda a transformar resultados técnicos en lec
 ## Vista previa del dashboard
 ![Dashboard Esperanza de Vida Global](dashboard_preview.png)
 
-> **Enlace en vivo (Streamlit Community Cloud):** [PEGA_AQUI_TU_LINK_DE_STREAMLIT_COMMUNITY_CLOUD]
+> **Enlace en vivo (Streamlit Community Cloud):** [https://dashboard-oms-vida-5hf9py9muotyolvewjr6l8.streamlit.app](https://dashboard-oms-vida-5hf9py9muotyolvewjr6l8.streamlit.app)
 
 ## Hallazgos principales del EDA
 * **Tendencia al alza con brecha de desarrollo:** Entre 2000 y 2015 la esperanza de vida promedio crece de forma sostenida, pero persiste una diferencia marcada entre países *Developed* (~79.2 años) y *Developing* (~67.1 años), respaldada por la prueba estadística.

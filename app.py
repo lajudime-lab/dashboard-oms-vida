@@ -29,7 +29,7 @@ def categorizar_esperanza(valor):
 
 @st.cache_data
 def cargar_datos():
-    df = pd.read_csv("data/Life_Expectancy_Data.csv")
+    df = pd.read_csv("Life_Expectancy_Data.csv")
     df.columns = df.columns.str.strip()
     df["Life_Expectancy_Category"] = df["Life expectancy"].apply(categorizar_esperanza)
     return df
